@@ -1,5 +1,8 @@
 Welcome to the HOME Page : !
 > voici les pages du wiki :
-[page installation] (Installation)
-[usage] (Usage)
-[API] (API)
+
+[page installation](Installation)
+
+[Page usage](Usage)
+
+[Page API](API)
